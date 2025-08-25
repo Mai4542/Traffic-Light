@@ -1,0 +1,7 @@
+[PROJECTS]
+Count=3
+Project0=..\..\Users\Public\mikro-projecs\code1\project1.mcppi
+Project1=..\..\Users\Public\mikro-projecs\code1\MyProject.mcppi
+Project2=..\..\Users\Public\mikro-projecs\code1\Pro1.mcppi
+[ActiveProject]
+Index=2
